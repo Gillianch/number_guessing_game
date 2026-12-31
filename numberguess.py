@@ -1,4 +1,4 @@
-#x = 500
+"""#x = 500
 # y = 0
 #y isnt needed
 
@@ -62,4 +62,4 @@ def number():
         print(i)
                 
 
-number()
+number()"""
